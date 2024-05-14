@@ -13,7 +13,7 @@ SimplyDMX currently has support for the following:
     * Drivers
         * Dummy (null output with inspection via API)
         * sACN/E.131 Multicast
-        * Enttex OpenDMX (single interface only w/ auto-discovery)
+        * Enttec OpenDMX (single interface only w/ auto-discovery)
 * Fixtures
     * Create
     * Edit
